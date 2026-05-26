@@ -1,0 +1,168 @@
+/*ESTILOS GENERALES*/
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin: 20px 30px;
+  color: #000;
+  background-color: #fff;
+}
+
+/*CASO 1 - TABLA DE EVALUACIONES*/
+#titulo-caso1 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.tabla-evaluaciones {
+  border-collapse: collapse;
+}
+
+.tabla-evaluaciones th,
+.tabla-evaluaciones td {
+  border: 1px solid #000;
+  padding: 5px 18px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.tabla-evaluaciones td:first-child {
+  text-align: left;
+}
+
+.aprobados {
+  background-color: green;
+  color: #000000;
+  font-weight: normal;
+}
+
+.suspendidos {
+  background-color: red;
+  color: #000000;
+  font-weight: normal;
+}
+
+/* CASO 2  */
+#titulo-caso2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.tabla-horario {
+  border-collapse: collapse;
+}
+
+.tabla-horario th,
+.tabla-horario td {
+  border: 1px solid #000;
+  padding: 6px 16px;
+  text-align: left;
+  font-size: 14px;
+  min-width: 80px;
+}
+
+.matematicas {
+  background-color: red;
+  color: #000000;
+}
+
+.lengua {
+  background-color: #8B0000;
+  color: #000000;
+}
+
+.informatica {
+  background-color: yellow;
+  color: #000;
+}
+
+.efisica {
+  background-color: pink;
+  color: #000;
+}
+
+.recreo {
+  background-color: green;
+  color: #000000;
+  text-align: center;
+}
+
+/*CASO 3 - MENÚ ESTRUCTURADO*/
+#titulo-caso3 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.menu-principal ul {
+  list-style-type: disc;
+  margin: 4px 0;
+  padding-left: 30px;
+}
+
+.menu-principal ul ul {
+  list-style-type: circle;
+}
+
+.menu-principal ol {
+  margin: 4px 0;
+  padding-left: 30px;
+}
+
+.menu-principal li {
+  margin: 3px 0;
+}
+
+.menu-principal a {
+  color: #1a0dab;
+  text-decoration: underline;
+}
+
+.menu-principal dl {
+  margin: 4px 0 4px 20px;
+}
+
+.menu-principal dt {
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.menu-principal dd {
+  margin-left: 60px;
+}
+
+/*INDEX - PÁGINA PRINCIPAL*/
+.index-container {
+  max-width: 400px;
+  margin: 60px auto;
+  font-family: Arial, sans-serif;
+}
+
+.index-container h1 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.index-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.index-container ul li {
+  margin: 10px 0;
+}
+
+.index-container ul li a {
+  display: block;
+  padding: 10px 16px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  text-decoration: none;
+  color: #000;
+  border-radius: 4px;
+}
+
+.index-container ul li a:hover {
+  background-color: #ddd;
+}
